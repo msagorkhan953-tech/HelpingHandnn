@@ -1,0 +1,26 @@
+{
+  "BOT_TOKEN": "8582853555:AAExc0b9RvhQCqMcSZjOMVQw3KlIXJrwGtI",
+  "OWNER_ID": 5829442690,
+  "MASTER_API_KEY": "AIzaSyAHmhW85Kr0BDr2Peh-OTcWa2ry9EaA6Dw",
+
+  "BOT_STATUS": "offline",
+  "ASSISTANT_ON": true,
+  "AUTO_REPLY": true,
+
+  "BANNER_ON": true,
+  "BANNER_IMAGE": "https://ibb.co.com/gLr9WkL6",
+
+  "ONLINE_MESSAGE": "🟢 আমি অনলাইনে আছি\nআপনার মেসেজ দেখা হচ্ছে ✅",
+  "OFFLINE_MESSAGE": "🔴 আমি অফলাইনে আছি\nঅনলাইনে আসলে উত্তর দেওয়া হবে 🙏",
+
+  "ADS_ON": false,
+  "ADS_INTERVAL": 5,
+  "ADS_TEXT": "📢 আমাদের সার্ভিস নিতে যোগাযোগ করুন",
+
+  "LOG_CHANNEL_ID": -1003548452437,
+
+  "STATS": {
+    "TOTAL_USERS": 0,
+    "TOTAL_MESSAGES": 0
+  }
+}
